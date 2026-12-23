@@ -5,7 +5,7 @@ on:
     branches: [main]
 
 env:
-  DOCKER_USER: yourusername
+  DOCKER_USER: aprnnh
 
 jobs:
   test:
